@@ -1,1 +1,1 @@
-editing in progress
+cafe market analysis

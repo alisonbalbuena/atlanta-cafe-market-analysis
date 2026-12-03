@@ -26,4 +26,5 @@ Worth noting: there's no review text in this dataset, so the use-case categories
 
 Tools used: Python, pandas, Google Places API, Google Sheets (pivot analysis), HTML/CSS/JavaScript (recommendation tool)
 
-Why I built this : I'm a Data Science and BBA student interested in the intersection of finance, data, and decision-making. This started as a way to practice pulling and analyzing real market data, and turned into a good exercise in not trusting the first number I saw. That instinct, checking what's actually driving a metric before acting on it, is something I want to keep building on.
+Why I built this : I'm a economics and industrial engineering student interested in the intersection of data, and decision-making
+. This started as a way to practice pulling and analyzing real market data, and turned into a good exercise in not trusting the first number I saw. That instinct, checking what's actually driving a metric before acting on it, is something I want to keep building on.
